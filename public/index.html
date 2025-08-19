@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>HP ホーム風 テストページ</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="brand">
+				<a href="#" aria-label="HP Home" class="logo">HP</a>
+			</div>
+			<nav class="main-nav" aria-label="グローバルナビゲーション">
+				<button class="nav-toggle" aria-expanded="false" aria-controls="nav-items">メニュー</button>
+				<ul id="nav-items" class="nav-items">
+					<li><a href="#products">製品</a></li>
+					<li><a href="#store">オンラインストア</a></li>
+					<li><a href="#support">サポート</a></li>
+				</ul>
+			</nav>
+			<div class="account">
+				<a href="#" class="link">登録</a>
+				<a href="#" class="link">マイ HP アカウント</a>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero hero-student" id="store">
+			<div class="container">
+				<h2 class="eyebrow">HPの学割2025</h2>
+				<h1>世界に羽ばたくための第一歩を</h1>
+				<p>世界186か国に事業展開するHPのPC</p>
+				<div class="actions">
+					<a class="btn primary" href="#">今すぐ購入</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="hero hero-omnibook">
+			<div class="container two-col">
+				<div>
+					<h2 class="eyebrow">デザインとパフォーマンスの融合</h2>
+					<h3>HP OmniBook X ノートパソコン</h3>
+					<div class="actions">
+						<a class="btn" href="#">さらに詳しく</a>
+					</div>
+				</div>
+				<div class="media placeholder" aria-hidden="true">画像</div>
+			</div>
+		</section>
+
+		<section class="hero hero-omen">
+			<div class="container two-col">
+				<div>
+					<h2 class="eyebrow">OMEN MAX 16</h2>
+					<h3>ゲーミングノートPCの再定義</h3>
+					<div class="actions">
+						<a class="btn" href="#">さらに詳しく</a>
+						<a class="btn primary" href="#">今すぐ購入</a>
+					</div>
+				</div>
+				<div class="media placeholder" aria-hidden="true">画像</div>
+			</div>
+		</section>
+
+		<section class="cards" id="products">
+			<div class="container">
+				<h2 class="section-title">モニター & PCアクセサリ</h2>
+				<ul class="card-grid">
+					<li class="card">
+						<h3>モニター</h3>
+						<a href="#" class="link">さらに詳しく</a>
+						<a href="#" class="link">今すぐ購入</a>
+					</li>
+					<li class="card">
+						<h3>マウス</h3>
+						<a href="#" class="link">さらに詳しく</a>
+						<a href="#" class="link">今すぐ購入</a>
+					</li>
+					<li class="card">
+						<h3>キーボード</h3>
+						<a href="#" class="link">さらに詳しく</a>
+						<a href="#" class="link">今すぐ購入</a>
+					</li>
+					<li class="card">
+						<h3>ウェブカム</h3>
+						<a href="#" class="link">さらに詳しく</a>
+						<a href="#" class="link">今すぐ購入</a>
+					</li>
+				</ul>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer" id="support">
+		<div class="container footer-top">
+			<nav class="footer-links">
+				<a href="#">会社情報</a>
+				<a href="#">ご利用条件・免責事項</a>
+				<a href="#">プライバシーへの取り組み</a>
+			</nav>
+			<div class="region">
+				<label for="country">国/地域と言語</label>
+				<select id="country">
+					<option>日本 (日本語)</option>
+					<option>United States (English)</option>
+					<option>Deutschland (Deutsch)</option>
+				</select>
+			</div>
+		</div>
+		<div class="container footer-bottom">
+			<small>©2025 HP Development Company, L.P. これは学習目的の模倣ページです。</small>
+		</div>
+	</footer>
+
+	<script>
+		const toggle = document.querySelector('.nav-toggle');
+		const nav = document.getElementById('nav-items');
+		if (toggle && nav) {
+			toggle.addEventListener('click', () => {
+				const expanded = toggle.getAttribute('aria-expanded') === 'true';
+				toggle.setAttribute('aria-expanded', String(!expanded));
+				nav.classList.toggle('open');
+			});
+		}
+	</script>
+</body>
+</html> 

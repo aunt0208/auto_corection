@@ -1,0 +1,8 @@
+{
+  "name": "auto_corection",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "verify": "node scripts/verify.js"
+  }
+} 

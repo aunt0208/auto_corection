@@ -3,8 +3,6 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "verify": "node scripts/verify.js",
-    "start": "node scripts/serve.js",
-    "serve": "node scripts/serve.js"
+    "verify": "node scripts/verify.js"
   }
 } 

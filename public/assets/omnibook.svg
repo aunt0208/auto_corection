@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+	<defs>
+		<linearGradient id="obg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0%" stop-color="#1f6feb"/>
+			<stop offset="100%" stop-color="#89b4ff"/>
+		</linearGradient>
+	</defs>
+	<rect width="800" height="400" fill="url(#obg)" rx="16"/>
+	<g fill="#ffffff" font-family="'Noto Sans JP', Arial, sans-serif" text-anchor="middle">
+		<text x="400" y="190" font-size="40" font-weight="700">HP OmniBook X</text>
+		<text x="400" y="235" font-size="22" opacity="0.9">デザインとパフォーマンスの融合</text>
+	</g>
+</svg> 
